@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Environment & IDE
+.venv/
+venv/
+env/
+.env
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Temporary and output files
+*.log
+fast_output.xlsx
+test_output.xlsx
+*_Separated_by_*.xlsx
